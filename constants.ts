@@ -220,7 +220,7 @@ export const TALKS: Talk[] = [
   {
     id: 't32',
     date: 'Dec 2026',
-    title: 'CCA Seminar',
+    title: 'Unlocking Fundamental Physics with CMB Polarization: First Results from the Simons Observatory',
     event: 'Center for Computational Astrophysics, Flatiron Institute, New York',
     type: 'Seminar',
     url: 'https://www.simonsfoundation.org/flatiron/computational-astrophysics/events/'
