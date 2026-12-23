@@ -20,8 +20,8 @@ const Home: React.FC = () => {
         
         {/* Content Overlay */}
         <div className="relative z-10 max-w-6xl mx-auto px-6 h-full flex flex-col justify-center pointer-events-none">
-           <div className="max-w-3xl pointer-events-auto">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif font-medium text-white leading-tight tracking-tight drop-shadow-2xl">
+           <div className="max-w-3xl">
+            <h1 className="w-fit pointer-events-auto text-4xl md:text-5xl lg:text-6xl font-serif font-medium text-white leading-tight tracking-tight drop-shadow-2xl">
               Susanna Azzoni <br/> 
               <span className="text-stone-100 italic text-2xl md:text-3xl lg:text-4xl mt-4 block font-light drop-shadow-lg">Cosmologist at Princeton University</span>
             </h1>
@@ -30,7 +30,7 @@ const Home: React.FC = () => {
       </div>
 
       {/* Main Content - Editorial Layout */}
-      <div className="max-w-6xl mx-auto px-6 relative z-20 mt-0 md:-mt-12 pb-24">
+      <div className="max-w-6xl mx-auto px-6 relative z-20 mt-0 md:-mt-12 2xl:mt-10 pb-24">
         <div className="flex flex-col md:flex-row gap-12 md:gap-24 items-start">
           
           {/* Left Column: Photo & Quick Links */}

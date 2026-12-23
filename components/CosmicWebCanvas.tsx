@@ -315,10 +315,10 @@ const CosmicWebCanvas: React.FC = () => {
 
     const handleMouseMove = (e: MouseEvent) => {
         const rect = canvas.getBoundingClientRect();
-        mouseRef.current = {
-            x: e.clientX - rect.left,
-            y: e.clientY - rect.top
-        };
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const inside = x >= 0 && y >= 0 && x <= rect.width && y <= rect.height;
+        mouseRef.current = inside ? { x, y } : { x: -9999, y: -9999 };
     };
 
     const handleMouseLeave = () => {
@@ -326,16 +326,17 @@ const CosmicWebCanvas: React.FC = () => {
     };
 
     window.addEventListener('resize', resize);
-    canvas.addEventListener('mousemove', handleMouseMove);
-    canvas.addEventListener('mouseleave', handleMouseLeave);
+    // Listen on the window so text layered over the canvas doesn't block the interaction
+    window.addEventListener('mousemove', handleMouseMove);
+    document.documentElement.addEventListener('mouseleave', handleMouseLeave);
     
     resize();
     animate();
 
     return () => {
       window.removeEventListener('resize', resize);
-      canvas.removeEventListener('mousemove', handleMouseMove);
-      canvas.removeEventListener('mouseleave', handleMouseLeave);
+      window.removeEventListener('mousemove', handleMouseMove);
+      document.documentElement.removeEventListener('mouseleave', handleMouseLeave);
       cancelAnimationFrame(animationFrameId);
     };
   }, []);

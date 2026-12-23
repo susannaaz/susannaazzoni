@@ -6,6 +6,7 @@ import Research from './pages/Research';
 import CMBSimulator from './pages/CMBSimulator';
 import Publications from './pages/Publications';
 import Talks from './pages/Talks';
+import CV from './pages/CV';
 import Contact from './pages/Contact';
 
 function RedirectHandler() {
@@ -32,6 +33,7 @@ function App() {
           <Route path="/research" element={<Research />} />
           <Route path="/research/simulator" element={<CMBSimulator />} />
           <Route path="/publications" element={<Publications />} />
+          <Route path="/cv" element={<CV />} />
           <Route path="/talks" element={<Talks />} />
           <Route path="/contact" element={<Contact />} />
         </Routes>

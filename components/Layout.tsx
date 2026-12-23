@@ -27,7 +27,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
     { path: '/', label: 'Home' },
     { path: '/research', label: 'Research' },
     { path: '/publications', label: 'Publications' },
-    // { path: '/cv', label: 'CV' },
+    { path: '/cv', label: 'CV' },
     { path: '/talks', label: 'Talks' },
     { path: '/contact', label: 'Contact' },
   ];
