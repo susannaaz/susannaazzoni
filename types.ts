@@ -40,6 +40,11 @@ export interface NewsItem {
   content: string;
 }
 
+export interface ExternalLink {
+  label: string;
+  url: string;
+}
+
 export interface Talk {
   id: string;
   date: string;
@@ -48,6 +53,16 @@ export interface Talk {
   location?: string;
   type: 'Invited' | 'Contributed' | 'Seminar' | 'Colloquium' | 'Poster' | 'Talk' | 'Seminar' | 'Colloquium' | 'Fireslide' | 'Poster';
   url?: string;
+  extraLinks?: ExternalLink[];
+}
+
+export interface OutreachItem {
+  id: string;
+  date: string;
+  title: string;
+  description: string;
+  category: string;
+  links: ExternalLink[];
 }
 
 export interface ChatMessage {

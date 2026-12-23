@@ -1,4 +1,4 @@
-import { Publication, ResearchArea, Collaboration, NewsItem, Talk } from './types';
+import { Publication, ResearchArea, Collaboration, NewsItem, Talk, OutreachItem } from './types';
 import { parseBibTex } from './utils/bibParser';
 import profileImg from './img/susannaaz.jpg';
 import researchImg from './img/gravity_group.png'
@@ -218,6 +218,22 @@ export const NEWS: NewsItem[] = [
 
 export const TALKS: Talk[] = [
   {
+    id: 't32',
+    date: 'Dec 2026',
+    title: 'CCA Seminar',
+    event: 'Center for Computational Astrophysics, Flatiron Institute, New York',
+    type: 'Seminar',
+    url: 'https://www.simonsfoundation.org/flatiron/computational-astrophysics/events/'
+  },
+  {
+    id: 't31',
+    date: 'Nov 2026',
+    title: 'Unlocking Fundamental Physics with CMB Polarization: First Results from the Simons Observatory',
+    event: 'KICP, University of Chicago',
+    type: 'Seminar',
+    url: 'https://astrophysics.uchicago.edu/events/event/2658/?past=y'
+  },
+  {
     id: 't1',
     date: 'Feb 2026',
     title: 'Exploring the Birth of the Universe with the CMB',
@@ -230,28 +246,32 @@ export const TALKS: Talk[] = [
     date: 'Dec 2025',
     title: 'Probing the Early Universe with the Simons Observatory',
     event: 'Weinberg Institute, UT Austin',
-    type: 'Seminar'
+    type: 'Seminar',
+    url: 'https://weinberg.utexas.edu/events/weinberg-institute-seminars/wi-seminar-susanna-azzoni'
+  },
+  {
+    id: 't4',
+    date: 'Oct 2025',
+    title: 'Simons Observatory: SAT Characterization From Early Survey Data',
+    event: 'COSMO 2025, Carnegie Mellon University, USA',
+    type: 'Contributed',
+    url: 'https://events.mcs.cmu.edu/cosmo-25/program/'
   },
   {
     id: 't3',
     date: 'July 2025',
     title: 'SAT status (maps and spectra), Filtering choices and ell knee, Towards first r, SO extended forecast, Constraining dust from ACT',
     event: 'Simons Observatory Collaboration Meeting, University of Manchester',
-    type: 'Invited'
-  },
-  {
-    id: 't4',
-    date: 'Jun 2025',
-    title: 'Simons Observatory: SAT Characterization From Early Survey Data',
-    event: 'COSMO 2025, Carnegie Mellon University, USA',
-    type: 'Contributed'
+    type: 'Invited',
+    url: 'https://www.souk.ac.uk/meeting_info.html'
   },
   {
     id: 't5',
     date: 'Jun 2025',
     title: 'Simons Observatory: SAT Characterization From Early Survey Data',
     event: 'mmUniverse 2025, University of Chicago, USA',
-    type: 'Contributed'
+    type: 'Contributed',
+    url: 'https://indico.uchicago.edu/event/455/contributions/1819/'
   },
   {
     id: 't6',
@@ -266,49 +286,56 @@ export const TALKS: Talk[] = [
     date: 'Jan 2025',
     title: 'Probing the Early Universe with the Simons Observatory',
     event: 'University of Pennsylvania',
-    type: 'Seminar'
+    type: 'Seminar',
+    url: 'https://live-sas-physics.pantheon.sas.upenn.edu/events/astrophysics-seminar-tba-11'
   },
   {
     id: 't8',
     date: 'Nov 2024',
     title: 'Mapping the Early Universe with the Simons Observatory',
     event: 'University of Melbourne',
-    type: 'Colloquium'
+    type: 'Colloquium',
+    url: 'https://www.ph.unimelb.edu.au/~creichardt/astro_group/astro_colloquium/talks/Susanna_Azzoni.html'
   },
   {
     id: 't9',
     date: 'Oct 2024',
     title: 'Early analysis from the Simons Observatory Small Aperture Telescopes',
     event: 'Kashiwa-no-ha Dark Matter and Cosmology Symposium, Tokyo, Japan',
-    type: 'Contributed'
+    type: 'Contributed',
+    url: 'https://indico.ipmu.jp/event/437/'
   },
   {
     id: 't10',
     date: 'Oct 2024',
     title: 'Early analysis from the Simons Observatory Small Aperture Telescopes',
     event: 'COSMO2024, Kyoto, Japan',
-    type: 'Contributed'
+    type: 'Contributed',
+    url: 'https://sites.google.com/view/cosmo2024/parallel-sessions/inflation-and-the-primordial-universe-i?authuser=0'
   },
   {
     id: 't11',
     date: 'July 2024',
     title: 'From maps to C_ell with the Simons Observatory first data',
     event: 'Simons Observatory Collaboration Meeting, University of Chicago',
-    type: 'Invited'
+    type: 'Invited',
+    url: 'https://kicp-workshops.uchicago.edu/2024-SO/'
   },
   {
     id: 't12',
     date: 'July 2023',
     title: 'Early Universe with CMB B-mode: observational challenges',
     event: 'The National Astronomy Meeting 2023, Cardiff',
-    type: 'Contributed'
+    type: 'Contributed',
+    url: 'https://nam2023.org/nam2023/'
   },
   {
     id: 't13',
     date: 'June 2023',
     title: 'CMB Spectral Distortion: foreground mitigation methods',
     event: 'UK Spectral Distortion Meeting, Royal Astronomical Society, London',
-    type: 'Invited'
+    type: 'Invited',
+    url: 'https://ras.ac.uk'
   },
   {
     id: 't14',
@@ -329,7 +356,8 @@ export const TALKS: Talk[] = [
     date: 'Nov 2022',
     title: 'Detecting the Cosmic Microwave Background through foregrounds and systematics',
     event: 'Princeton University Gravity Group',
-    type: 'Seminar'
+    type: 'Seminar',
+    url: 'https://www.ias.edu/sns/events/princeton-university-gravity-group-lunch-seminar-7'
   },
   {
     id: 't17',
@@ -360,7 +388,10 @@ export const TALKS: Talk[] = [
     title: 'From Planck to the future of CMB',
     event: 'Ferrara, Italy',
     type: 'Poster',
-    url: 'https://drive.google.com/file/d/1-ZHafHvx_vneE2XOlLWlIPUF3Bc2lU51/view?usp=sharing'
+    url: 'https://drive.google.com/file/d/1-ZHafHvx_vneE2XOlLWlIPUF3Bc2lU51/view?usp=sharing',
+    extraLinks: [
+      { label: 'Second Poster', url: 'https://drive.google.com/file/d/1wFsklK4EnCZKdL-9j4--esyM1gVFLu52/view?usp=sharing' }
+    ]
   },
   {
     id: 't21',
@@ -441,6 +472,44 @@ export const TALKS: Talk[] = [
     event: '18th International Workshop on Low Temperature Detectors 18, Milan, Italy',
     type: 'Poster',
     url: 'https://agenda.infn.it/event/15448/contributions/95661/attachments/65653/80018/LTD_poster_final_-_Azzoni_S.pdf'
+  }
+];
+
+export const OUTREACH: OutreachItem[] = [
+  {
+    id: 'o1',
+    date: 'Dec 2026',
+    title: 'Frontiers in Space',
+    description: 'Invited public speaker at the Free Library of Philadelphia, USA. Organised by ISSNAF and the Consulate General of Italy in Philadelphia.',
+    category: 'Public Talk',
+    links: [{ label: 'Event Page', url: 'https://libwww.freelibrary.org/calendar/event/185987' }]
+  },
+  {
+    id: 'o2',
+    date: '2024 - 2025',
+    title: 'Zoom a Princeton Physicist (ZAPP)',
+    description: 'Outreach organizer, Princeton Physics Equity, Diversity and Inclusion.',
+    category: 'Organizer',
+    links: [{ label: 'Website', url: 'https://phy.princeton.edu/edi-initiative' }]
+  },
+  {
+    id: 'o3',
+    date: 'Aug 2023',
+    title: 'Pythagorean Astronomy podcast',
+    description: 'Interviewed for the episode "National Astronomy Meeting - part 2".',
+    category: 'Podcast',
+    links: [
+      { label: 'Apple Podcasts', url: 'https://podcasts.apple.com/gb/podcast/pythagorean-astronomy/id1330314712' },
+      { label: 'Spotify', url: 'https://open.spotify.com/show/592JiOEJdtGF7zEqgBnb23' }
+    ]
+  },
+  {
+    id: 'o4',
+    date: 'July 2021',
+    title: 'Calculating the Age of the Universe',
+    description: 'Organized a high school activity in Oxford, UK.',
+    category: 'School Activity',
+    links: [{ label: 'Slides', url: 'https://docs.google.com/presentation/d/16Gudx3jZKFvr-ywjzpw3t08bZS-T7YZHl5an0-c3CFY/edit?usp=sharing' }]
   }
 ];
 
